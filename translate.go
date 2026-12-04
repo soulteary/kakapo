@@ -362,6 +362,10 @@ func (a *TranslateApp) AddHistory(body *HistoryPostBody) error {
 	if err != nil {
 		return err
 	}
+	return store.Add(historyEntryFromPost(body))
+}
+
+func historyEntryFromPost(body *HistoryPostBody) history.Entry {
 	createdAt := body.CreatedAt
 	if createdAt == 0 {
 		createdAt = time.Now().Unix()
@@ -396,20 +400,17 @@ func (a *TranslateApp) AddHistory(body *HistoryPostBody) error {
 				}
 			}
 		}
-		if e.LatencyMs == 0 && len(body.Results) > 0 {
+		if e.LatencyMs == 0 {
 			for _, r := range body.Results {
 				if r.LatencyMs > e.LatencyMs {
 					e.LatencyMs = r.LatencyMs
 				}
 			}
 		}
-	} else if body.Output != "" {
-		if body.Model != "" {
-			e.Models = []string{body.Model}
-		}
-		e.LatencyMs = body.LatencyMs
+	} else if body.Output != "" && body.Model != "" {
+		e.Models = []string{body.Model}
 	}
-	return store.Add(e)
+	return e
 }
 
 // GetHistory returns history entries, optionally filtered by search query.
