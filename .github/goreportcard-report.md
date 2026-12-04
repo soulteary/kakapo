@@ -1,11 +1,11 @@
 # Go Report Card
 
-**Grade: A+** (97.8%)
+**Grade: A+** (98.0%)
 
 | Metric | Value |
 | ------ | ----- |
 | Files | 54 |
-| Issues | 10 |
+| Issues | 9 |
 
 ## Checks
 
@@ -13,7 +13,7 @@
 | ----- | ----- |
 | gofmt | 100% |
 | go_vet | 100% |
-| gocyclo | 81% |
+| gocyclo | 83% |
 | ineffassign | 100% |
 | license | 100% |
 | misspell | 100% |
@@ -22,30 +22,28 @@
 
 ### gocyclo
 
-- `internal/persistence/file_test.go`
-  - Line 76: cyclomatic complexity 18 for function TestSyncCloseRenameAndCommitUncertainty
-- `internal/config/storage_linux_test.go`
-  - Line 36: cyclomatic complexity 16 for function TestConfigPathsAndIOFailures
-- `credential_crash_linux_test.go`
-  - Line 64: cyclomatic complexity 27 for function TestCredentialJournalSurvivesProcessTermination
-- `runtime_linux_test.go`
-  - Line 75: cyclomatic complexity 25 for function TestSettingsRoundTrip
-  - Line 373: cyclomatic complexity 19 for function TestTranslationProviderBindingAndPartialFailure
-  - Line 202: cyclomatic complexity 19 for function TestHistoryBusinessRoundTrip
-- `internal/translate/client.go`
-  - Line 191: cyclomatic complexity 20 for function (*Client).Translate
 - `credential_updates_linux_test.go`
   - Line 165: cyclomatic complexity 17 for function TestCredentialMarkerFailureAndInvalidIdentifiers
   - Line 57: cyclomatic complexity 17 for function TestCredentialCommitFailureBlocksMismatchedTranslation
 - `internal/history/store_test.go`
   - Line 206: cyclomatic complexity 16 for function TestStoreReadAndWriteFailures
-- `server_translate.go`
-  - Line 93: cyclomatic complexity 40 for function (*TranslateWebService).setupTranslateRoutes
 - `translate.go`
   - Line 520: cyclomatic complexity 35 for function (*TranslateApp).SaveSettings
   - Line 232: cyclomatic complexity 21 for function (*TranslateApp).TranslateParallel
 - `internal/persistence/process_linux_test.go`
   - Line 27: cyclomatic complexity 26 for function TestProcessTerminationAtCommitBoundary
+- `runtime_linux_test.go`
+  - Line 75: cyclomatic complexity 25 for function TestSettingsRoundTrip
+  - Line 373: cyclomatic complexity 19 for function TestTranslationProviderBindingAndPartialFailure
+  - Line 202: cyclomatic complexity 19 for function TestHistoryBusinessRoundTrip
+- `internal/config/storage_linux_test.go`
+  - Line 36: cyclomatic complexity 16 for function TestConfigPathsAndIOFailures
+- `server_translate.go`
+  - Line 93: cyclomatic complexity 40 for function (*TranslateWebService).setupTranslateRoutes
+- `credential_crash_linux_test.go`
+  - Line 64: cyclomatic complexity 27 for function TestCredentialJournalSurvivesProcessTermination
+- `internal/persistence/file_test.go`
+  - Line 76: cyclomatic complexity 18 for function TestSyncCloseRenameAndCommitUncertainty
 
 ---
 

@@ -7,9 +7,9 @@
     "skipped": 0
   },
   "coverage": {
-    "covered_statements": 936,
-    "total_statements": 975,
-    "percentage": 96,
+    "covered_statements": 938,
+    "total_statements": 977,
+    "percentage": 96.01,
     "threshold": 95
   },
   "packages": [
@@ -60,7 +60,7 @@
       "status": "pass",
       "tests": 20,
       "failed": 0,
-      "coverage": 96.91
+      "coverage": 96.97
     },
     {
       "name": "internal/wails/events",

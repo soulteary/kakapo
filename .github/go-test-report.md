@@ -8,7 +8,7 @@
 | Passed | 80 |
 | Failed | 0 |
 | Skipped | 0 |
-| Coverage | 96.00% |
+| Coverage | 96.01% |
 | Threshold | 95.00% |
 
 ### Packages
@@ -21,7 +21,7 @@
 | internal/persistence | pass | 5 | 0 | 93.33% |
 | internal/secrets | pass | 1 | 0 | 100.00% |
 | internal/speech | pass | 1 | 0 | 100.00% |
-| internal/translate | pass | 20 | 0 | 96.91% |
+| internal/translate | pass | 20 | 0 | 96.97% |
 | internal/wails/events | pass | 1 | 0 | 100.00% |
 | internal/wails/menu | pass | 1 | 0 | 61.54% |
 | internal/wails/splash | pass | 1 | 0 | 81.25% |
