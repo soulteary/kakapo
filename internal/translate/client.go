@@ -196,28 +196,7 @@ func (c *Client) Translate(systemPrompt, userText string) (string, error) {
 		return "", ErrInvalidConfig
 	}
 
-	reqBody := ChatCompletionsRequest{
-		Model: c.Model,
-		Messages: []Message{
-			{Role: "system", Content: systemPrompt},
-			{Role: "user", Content: userText},
-		},
-	}
-	prof := profileForModel(c.Model)
-	if prof.sendTemperature {
-		temp := c.Temperature
-		reqBody.Temperature = &temp
-	}
-	if prof.maxTokens > 0 {
-		reqBody.MaxTokens = prof.maxTokens
-	}
-	if prof.thinking != "" {
-		reqBody.Thinking = &ThinkingOption{Type: prof.thinking}
-	}
-	if prof.reasoningEffort != "" {
-		reqBody.ReasoningEffort = prof.reasoningEffort
-	}
-	body, err := json.Marshal(reqBody)
+	body, err := json.Marshal(c.chatCompletionsRequest(systemPrompt, userText))
 	if err != nil {
 		return "", fmt.Errorf("encode request: %w", err)
 	}
@@ -241,6 +220,35 @@ func (c *Client) Translate(systemPrompt, userText string) (string, error) {
 	}
 	defer resp.Body.Close()
 
+	return decodeTranslationResponse(resp)
+}
+
+func (c *Client) chatCompletionsRequest(systemPrompt, userText string) ChatCompletionsRequest {
+	reqBody := ChatCompletionsRequest{
+		Model: c.Model,
+		Messages: []Message{
+			{Role: "system", Content: systemPrompt},
+			{Role: "user", Content: userText},
+		},
+	}
+	prof := profileForModel(c.Model)
+	if prof.sendTemperature {
+		temp := c.Temperature
+		reqBody.Temperature = &temp
+	}
+	if prof.maxTokens > 0 {
+		reqBody.MaxTokens = prof.maxTokens
+	}
+	if prof.thinking != "" {
+		reqBody.Thinking = &ThinkingOption{Type: prof.thinking}
+	}
+	if prof.reasoningEffort != "" {
+		reqBody.ReasoningEffort = prof.reasoningEffort
+	}
+	return reqBody
+}
+
+func decodeTranslationResponse(resp *http.Response) (string, error) {
 	if resp.StatusCode != http.StatusOK {
 		switch {
 		case resp.StatusCode == http.StatusUnauthorized:
