@@ -22,18 +22,23 @@
 
 ### gocyclo
 
+- `internal/persistence/file_test.go`
+  - Line 76: cyclomatic complexity 18 for function TestSyncCloseRenameAndCommitUncertainty
+- `internal/config/storage_linux_test.go`
+  - Line 36: cyclomatic complexity 16 for function TestConfigPathsAndIOFailures
 - `credential_crash_linux_test.go`
   - Line 64: cyclomatic complexity 27 for function TestCredentialJournalSurvivesProcessTermination
 - `runtime_linux_test.go`
   - Line 75: cyclomatic complexity 25 for function TestSettingsRoundTrip
-  - Line 346: cyclomatic complexity 19 for function TestTranslationProviderBindingAndPartialFailure
+  - Line 373: cyclomatic complexity 19 for function TestTranslationProviderBindingAndPartialFailure
   - Line 202: cyclomatic complexity 19 for function TestHistoryBusinessRoundTrip
 - `internal/translate/client.go`
   - Line 191: cyclomatic complexity 20 for function (*Client).Translate
+- `credential_updates_linux_test.go`
+  - Line 165: cyclomatic complexity 17 for function TestCredentialMarkerFailureAndInvalidIdentifiers
+  - Line 57: cyclomatic complexity 17 for function TestCredentialCommitFailureBlocksMismatchedTranslation
 - `internal/history/store_test.go`
   - Line 206: cyclomatic complexity 16 for function TestStoreReadAndWriteFailures
-- `internal/config/storage_linux_test.go`
-  - Line 36: cyclomatic complexity 16 for function TestConfigPathsAndIOFailures
 - `server_translate.go`
   - Line 93: cyclomatic complexity 40 for function (*TranslateWebService).setupTranslateRoutes
 - `translate.go`
@@ -41,11 +46,6 @@
   - Line 232: cyclomatic complexity 21 for function (*TranslateApp).TranslateParallel
 - `internal/persistence/process_linux_test.go`
   - Line 27: cyclomatic complexity 26 for function TestProcessTerminationAtCommitBoundary
-- `internal/persistence/file_test.go`
-  - Line 76: cyclomatic complexity 18 for function TestSyncCloseRenameAndCommitUncertainty
-- `credential_updates_linux_test.go`
-  - Line 165: cyclomatic complexity 17 for function TestCredentialMarkerFailureAndInvalidIdentifiers
-  - Line 57: cyclomatic complexity 17 for function TestCredentialCommitFailureBlocksMismatchedTranslation
 
 ---
 

@@ -4,18 +4,18 @@
 
 | Metric | Value |
 | --- | --- |
-| Total | 79 |
-| Passed | 79 |
+| Total | 80 |
+| Passed | 80 |
 | Failed | 0 |
 | Skipped | 0 |
-| Coverage | 95.90% |
+| Coverage | 96.00% |
 | Threshold | 95.00% |
 
 ### Packages
 
 | Package | Status | Tests | Failed | Coverage |
 | --- | --- | --- | --- | --- |
-| . | pass | 22 | 0 | 95.91% |
+| . | pass | 23 | 0 | 96.10% |
 | internal/config | pass | 12 | 0 | 100.00% |
 | internal/history | pass | 12 | 0 | 98.81% |
 | internal/persistence | pass | 5 | 0 | 93.33% |
