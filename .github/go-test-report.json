@@ -7,8 +7,8 @@
     "skipped": 0
   },
   "coverage": {
-    "covered_statements": 936,
-    "total_statements": 976,
+    "covered_statements": 935,
+    "total_statements": 975,
     "percentage": 95.9,
     "threshold": 95
   },
@@ -18,7 +18,7 @@
       "status": "pass",
       "tests": 22,
       "failed": 0,
-      "coverage": 95.92
+      "coverage": 95.91
     },
     {
       "name": "internal/config",

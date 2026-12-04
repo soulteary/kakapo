@@ -15,7 +15,7 @@
 
 | Package | Status | Tests | Failed | Coverage |
 | --- | --- | --- | --- | --- |
-| . | pass | 22 | 0 | 95.92% |
+| . | pass | 22 | 0 | 95.91% |
 | internal/config | pass | 12 | 0 | 100.00% |
 | internal/history | pass | 12 | 0 | 98.81% |
 | internal/persistence | pass | 5 | 0 | 93.33% |
