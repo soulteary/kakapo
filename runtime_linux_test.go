@@ -321,11 +321,13 @@ type testCredentials struct {
 	mu     sync.Mutex
 	keys   map[string]string
 	setErr error
+	gets   int
 }
 
 func (s *testCredentials) Get(service, account string) (string, error) {
 	s.mu.Lock()
 	defer s.mu.Unlock()
+	s.gets++
 	return s.keys[account], nil
 }
 func (s *testCredentials) Set(service, account, key string) error {
@@ -343,6 +345,31 @@ func (s *testCredentials) Delete(service, account string) error {
 	delete(s.keys, account)
 	return nil
 }
+
+func TestTranslationReadsCredentialsOnceForMultipleModels(t *testing.T) {
+	isolatedConfig(t)
+	c := config.Default()
+	c.Providers = []config.ProviderConfig{{
+		ID: "shared", BaseURL: "https://provider.example.invalid", Models: []string{"first", "second"}, Enabled: true,
+	}}
+	writeConfig(t, c)
+	store := &testCredentials{}
+	a := NewTranslateApp()
+	a.credentials = store
+	result, err := a.TranslateParallel("source", "zh", []string{"en"}, nil)
+	if err != nil || len(result.Results) != 2 {
+		t.Fatalf("parallel translation = %+v, %v, want two results", result, err)
+	}
+	for _, item := range result.Results {
+		if item.Error != translate.ErrorMessage(translate.ErrNoAPIKey) {
+			t.Errorf("error for model %s = %q, want missing credentials", item.Model, item.Error)
+		}
+	}
+	if store.gets != 1 {
+		t.Errorf("credential reads = %d, want 1 for both models", store.gets)
+	}
+}
+
 func TestTranslationProviderBindingAndPartialFailure(t *testing.T) {
 	isolatedConfig(t)
 	srv := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
