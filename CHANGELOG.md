@@ -1,5 +1,10 @@
 # Changelog
 
+## v2026.12.12 - 2026-12-12
+
+- Build with Go 1.27.5.
+- Separate translation history conversion and chat response decoding, and test shared provider credential lookups.
+
 ## v2026.11.26 - 2026-11-26
 
 Update the build to Go 1.27.4, Wails v3.1.0 and Bun 1.4.5 with the current frontend/system dependencies. This replaces the previous Wails beta build baseline. Existing credential recovery markers and storage safety boundaries remain applicable; this release does not introduce a new data migration. The macOS universal bundle retains an ad-hoc signature; it is not Developer ID notarization.
