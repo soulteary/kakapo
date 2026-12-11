@@ -22,28 +22,28 @@
 
 ### gocyclo
 
-- `internal/history/store_test.go`
-  - Line 206: cyclomatic complexity 16 for function TestStoreReadAndWriteFailures
-- `server_translate.go`
-  - Line 93: cyclomatic complexity 40 for function (*TranslateWebService).setupTranslateRoutes
-- `internal/persistence/process_linux_test.go`
-  - Line 27: cyclomatic complexity 26 for function TestProcessTerminationAtCommitBoundary
-- `credential_updates_linux_test.go`
-  - Line 165: cyclomatic complexity 17 for function TestCredentialMarkerFailureAndInvalidIdentifiers
-  - Line 57: cyclomatic complexity 17 for function TestCredentialCommitFailureBlocksMismatchedTranslation
-- `internal/config/storage_linux_test.go`
-  - Line 36: cyclomatic complexity 16 for function TestConfigPathsAndIOFailures
 - `translate.go`
   - Line 520: cyclomatic complexity 35 for function (*TranslateApp).SaveSettings
   - Line 232: cyclomatic complexity 21 for function (*TranslateApp).TranslateParallel
-- `credential_crash_linux_test.go`
-  - Line 64: cyclomatic complexity 27 for function TestCredentialJournalSurvivesProcessTermination
 - `runtime_linux_test.go`
   - Line 75: cyclomatic complexity 25 for function TestSettingsRoundTrip
   - Line 373: cyclomatic complexity 19 for function TestTranslationProviderBindingAndPartialFailure
   - Line 202: cyclomatic complexity 19 for function TestHistoryBusinessRoundTrip
 - `internal/persistence/file_test.go`
   - Line 76: cyclomatic complexity 18 for function TestSyncCloseRenameAndCommitUncertainty
+- `internal/history/store_test.go`
+  - Line 206: cyclomatic complexity 16 for function TestStoreReadAndWriteFailures
+- `internal/config/storage_linux_test.go`
+  - Line 36: cyclomatic complexity 16 for function TestConfigPathsAndIOFailures
+- `server_translate.go`
+  - Line 93: cyclomatic complexity 40 for function (*TranslateWebService).setupTranslateRoutes
+- `credential_crash_linux_test.go`
+  - Line 64: cyclomatic complexity 27 for function TestCredentialJournalSurvivesProcessTermination
+- `internal/persistence/process_linux_test.go`
+  - Line 27: cyclomatic complexity 26 for function TestProcessTerminationAtCommitBoundary
+- `credential_updates_linux_test.go`
+  - Line 165: cyclomatic complexity 17 for function TestCredentialMarkerFailureAndInvalidIdentifiers
+  - Line 57: cyclomatic complexity 17 for function TestCredentialCommitFailureBlocksMismatchedTranslation
 
 ---
 
