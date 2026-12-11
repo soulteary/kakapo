@@ -18,7 +18,7 @@
   <a href="https://github.com/soulteary/kakapo/blob/main/LICENSE">
     <img alt="License" src="https://img.shields.io/github/license/soulteary/kakapo?style=flat-square" />
   </a>
-  <img alt="Go" src="https://img.shields.io/badge/Go-1.27.4-00ADD8?style=flat-square&logo=go&logoColor=white" />
+  <img alt="Go" src="https://img.shields.io/badge/Go-1.27.5-00ADD8?style=flat-square&logo=go&logoColor=white" />
   <img alt="Wails" src="https://img.shields.io/badge/Wails-v3.1.0-ff4f8b?style=flat-square" />
   <img alt="Vite" src="https://img.shields.io/badge/Vite-8-646CFF?style=flat-square&logo=vite&logoColor=white" />
   <img alt="Bun" src="https://img.shields.io/badge/Bun-ready-000000?style=flat-square&logo=bun&logoColor=white" />
@@ -143,7 +143,7 @@ cd kakapo
 
 需要安装：
 
-- Go `1.27.4`
+- Go `1.27.5`
 - [Bun](https://bun.sh/)
 - Wails CLI：`wails3`
 - Task：`task`
