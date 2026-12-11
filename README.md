@@ -87,7 +87,7 @@ Kakapo 也是一份完整的 [Wails v3](https://v3alpha.wails.io/) 桌面应用�
 | 层级 | 技术 |
 | --- | --- |
 | 桌面框架 | Wails v3 / Go / 原生 WebView |
-| 后端服务 | Go 1.27.4、Echo v4、Wails Service |
+| 后端服务 | Go 1.27.5、Echo v4、Wails Service |
 | 前端 | Vite 8、原生 JavaScript、多页面构建 |
 | 任务编排 | Task（`Taskfile.yml`） |
 | 依赖管理 | Go Modules、Bun |
