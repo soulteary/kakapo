@@ -11,8 +11,8 @@
 
 | Check | Score |
 | ----- | ----- |
-| gofmt | 100% |
 | go_vet | 100% |
+| gofmt | 100% |
 | gocyclo | 83% |
 | ineffassign | 100% |
 | license | 100% |
@@ -29,10 +29,9 @@
   - Line 75: cyclomatic complexity 25 for function TestSettingsRoundTrip
   - Line 373: cyclomatic complexity 19 for function TestTranslationProviderBindingAndPartialFailure
   - Line 202: cyclomatic complexity 19 for function TestHistoryBusinessRoundTrip
-- `internal/persistence/file_test.go`
-  - Line 76: cyclomatic complexity 18 for function TestSyncCloseRenameAndCommitUncertainty
-- `internal/history/store_test.go`
-  - Line 206: cyclomatic complexity 16 for function TestStoreReadAndWriteFailures
+- `credential_updates_linux_test.go`
+  - Line 165: cyclomatic complexity 17 for function TestCredentialMarkerFailureAndInvalidIdentifiers
+  - Line 57: cyclomatic complexity 17 for function TestCredentialCommitFailureBlocksMismatchedTranslation
 - `internal/config/storage_linux_test.go`
   - Line 36: cyclomatic complexity 16 for function TestConfigPathsAndIOFailures
 - `server_translate.go`
@@ -41,9 +40,10 @@
   - Line 64: cyclomatic complexity 27 for function TestCredentialJournalSurvivesProcessTermination
 - `internal/persistence/process_linux_test.go`
   - Line 27: cyclomatic complexity 26 for function TestProcessTerminationAtCommitBoundary
-- `credential_updates_linux_test.go`
-  - Line 165: cyclomatic complexity 17 for function TestCredentialMarkerFailureAndInvalidIdentifiers
-  - Line 57: cyclomatic complexity 17 for function TestCredentialCommitFailureBlocksMismatchedTranslation
+- `internal/persistence/file_test.go`
+  - Line 76: cyclomatic complexity 18 for function TestSyncCloseRenameAndCommitUncertainty
+- `internal/history/store_test.go`
+  - Line 206: cyclomatic complexity 16 for function TestStoreReadAndWriteFailures
 
 ---
 
