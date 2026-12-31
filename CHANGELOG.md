@@ -1,5 +1,10 @@
 # Changelog
 
+## v2027.01.01 - 2027-01-01
+
+- Update Wails and its JavaScript runtime together to 3.2.0, and refresh Go dependencies.
+- Build with Bun 1.5.0 and Vite 8.4.6. Refresh the CI and release actions.
+
 ## v2026.12.12 - 2026-12-12
 
 - Build with Go 1.27.5.
